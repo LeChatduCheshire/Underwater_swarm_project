@@ -4,6 +4,13 @@ An academic project exploring the design of a small underwater robot platform fo
 
 ![Modular underwater ROV concept](figures/underactuated_rov_cad.png)
 
+## License
+
+This project is licensed under the GNU General Public License v3.0.
+See the [LICENSE](LICENSE.md) file for details.
+
+Copyright (C) 2026 Thibault Lucas
+
 ## Repository map
 
 - [`hardware/CAD/`](hardware/CAD/) — vehicle assembly and component CAD source files.
