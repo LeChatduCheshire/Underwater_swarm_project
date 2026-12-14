@@ -44,3 +44,12 @@ git submodule update --init --recursive
 ```
 
 CAD source files are provided in the formats present in their respective folders (including Autodesk Inventor files, STEP/IGES models, and printable files where available). Refer to each folder's documentation for format-specific details. No software build or simulation entry point is currently documented in this repository.
+
+## Simulation
+
+The simulation environment using this design to test different control methods can be found in the following repo: [Simulation environment and controllers](https://github.com/Stargix/underwater-moving-mass-control)
+
+To use the CAD model in the MuJoCo environment, we generated a simplified STL version of the CAD. You will find the python program to generate this here: ![CAD_to_simplified_STL_generation.py](hardware/CAD/mujoco_models/CAD_to_simplified_STL_generation.py)
+
+Simulation snapshot:
+![Mujoco simulation snapshot](figures/mujoco_simulation_render.png)
